@@ -13,7 +13,7 @@
     "test:live": "node --test --test-concurrency=1 \"test/live/*.live.ts\""
   },
   "devDependencies": {
-    "@types/node": "^22.18.0",
+    "@types/node": "^22.20.7",
     "graphql": "^17.0.2",
     "typescript": "^7.0.2"
   },
